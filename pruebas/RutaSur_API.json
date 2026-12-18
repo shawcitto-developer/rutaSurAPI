@@ -1,0 +1,695 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "RutaSur API",
+    "collectionId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+    "dateExported": "2026-12-18T10:39:41.956Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "4b56b9bf-b440-47c4-8e8e-7c76f8fd3bac",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200",
+            "url": "http://127.0.0.1:8000/api/ordenes/9999/",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2026-12-18T10:04:28.537Z",
+            "modified": "2026-12-18T10:04:28.537Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "ea09fc00-3d62-4674-9021-4188112f7ac7",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/?activa=true",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:06:54.375Z",
+            "modified": "2026-12-18T10:06:54.375Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "activa",
+                    "value": "true",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "661bf544-ca08-4f21-bcaa-8081487627dc",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:21:23.882Z",
+            "modified": "2026-12-18T10:21:23.882Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"nombre\": \"Cambio de Neumáticos\", \"descripcion\": \"Montaje y balanceo\", \"activa\": true}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "f26bc4ba-d1bf-4bce-b2c0-6b022e24485d",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:22:55.592Z",
+            "modified": "2026-12-18T10:22:55.592Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"nombre\": \"Cambio de Neumáticos\", \"descripcion\": \"Montaje y balanceo\", \"activa\": true}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "cd9d1892-6f4a-4a0e-9546-5cafc7ea126d",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:23:56.031Z",
+            "modified": "2026-12-18T10:23:56.031Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "f044b812-d0a6-49a5-aa1a-376eb84fdce4",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/4/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:24:20.454Z",
+            "modified": "2026-12-18T10:24:20.454Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "ac50ee56-b4c7-47f3-9ca1-ce65188c9aff",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/4/",
+            "method": "PUT",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:24:38.055Z",
+            "modified": "2026-12-18T10:24:38.055Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"nombre\": \"Cambio de Neumáticos\", \"descripcion\": \"Montaje, balanceo y alineación\", \"activa\": true}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "189c8331-17b3-42c6-a4eb-d46f5a36d26a",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/4/",
+            "method": "PATCH",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:24:53.656Z",
+            "modified": "2026-12-18T10:24:53.656Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"activa\": false}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "19564381-ceda-4989-830b-0cbf05e128b7",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/?activa=true",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:25:43.622Z",
+            "modified": "2026-12-18T10:25:43.622Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "activa",
+                    "value": "true",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "aa40c289-a30e-4168-b88c-826b47682961",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/4/",
+            "method": "DELETE",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:26:52.973Z",
+            "modified": "2026-12-18T10:26:52.973Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "34de28b7-29d4-4bf3-b810-43be4c884e63",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:27:10.377Z",
+            "modified": "2026-12-18T10:27:10.377Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"patente\": \"wxyz99\", \"marca\": \"Suzuki\", \"modelo\": \"Swift\", \"anio\": 2019, \"propietario\": 1}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "f46b7c91-a5f4-4872-9165-ab4884a72208",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:27:26.756Z",
+            "modified": "2026-12-18T10:27:26.756Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "06b6a163-9dba-4417-99e4-47a5a1c16db6",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/5/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:27:39.146Z",
+            "modified": "2026-12-18T10:27:39.146Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "1628513e-b590-4986-821c-d10d00074024",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/5/",
+            "method": "PUT",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:27:53.377Z",
+            "modified": "2026-12-18T10:27:53.377Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"patente\": \"WXYZ99\", \"marca\": \"Suzuki\", \"modelo\": \"Swift\", \"anio\": 2020, \"propietario\": 1}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "740b22b7-2295-4952-814e-3cc024709272",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/5/",
+            "method": "PATCH",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:28:09.288Z",
+            "modified": "2026-12-18T10:28:09.288Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"anio\": 2021}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "feb8218c-258a-4894-a8ae-d081719170f8",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/5/",
+            "method": "DELETE",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:28:49.727Z",
+            "modified": "2026-12-18T10:28:49.727Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "42e3cf99-80be-41b2-8ca2-7851fdb8f5ee",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:29:12.780Z",
+            "modified": "2026-12-18T10:29:12.780Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"folio\": \"OT-0007\", \"vehiculo\": 1, \"categoria\": 1, \"diagnostico\": \"Revisión general\", \"costo_total\": \"45000\", \"estado\": \"INGRESADA\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "2d6d8fab-a01a-4eca-b617-1f5941440d5a",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:29:22.873Z",
+            "modified": "2026-12-18T10:29:22.873Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "d32fecd4-7d2d-47f2-9f36-985df9bc3c40",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/7/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:29:42.864Z",
+            "modified": "2026-12-18T10:29:42.864Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "75421c59-0ee2-4bcf-ae7e-01550462e758",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/7/",
+            "method": "PUT",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:29:57.582Z",
+            "modified": "2026-12-18T10:29:57.582Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"folio\": \"OT-0007\", \"vehiculo\": 1, \"categoria\": 1, \"diagnostico\": \"Revisión general en curso\", \"costo_total\": \"50000\", \"estado\": \"EN_REPARACION\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "4f2d6bea-8d4d-4c02-872f-f2bea682b899",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/7/",
+            "method": "PATCH",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:30:13.894Z",
+            "modified": "2026-12-18T10:30:13.894Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"estado\": \"FINALIZADA\", \"diagnostico\": \"Revisión completa, se cambió aceite y filtros\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "b2875af0-a040-4c9c-be93-3eac5af7ccfe",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/7/",
+            "method": "DELETE",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:30:46.072Z",
+            "modified": "2026-12-18T10:30:46.072Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "875e0956-0685-412c-ae88-f6dbe296cea4",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/clientes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:31:37.038Z",
+            "modified": "2026-12-18T10:31:37.038Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"rut\": \"11111111 1\", \"nombre\": \"Test\", \"correo\": \"test1@correo.cl\", \"telefono\": \"+56911111111\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "9689ede4-1908-4f19-a2c6-2c70e209ef07",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/clientes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:32:34.623Z",
+            "modified": "2026-12-18T10:32:34.623Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"rut\": \"111111111\", \"nombre\": \"Test\", \"correo\": \"test2@correo.cl\", \"telefono\": \"+56911111111\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "e70d4352-ebeb-46ca-b113-342bf1b24fc9",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:33:29.822Z",
+            "modified": "2026-12-18T10:33:29.822Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"patente\": \"QQQQ11\", \"marca\": \"Ford\", \"modelo\": \"Fiesta\", \"anio\": 1950, \"propietario\": 1}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "576196d8-5318-4dd2-b103-e8724b52a778",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:33:55.411Z",
+            "modified": "2026-12-18T10:33:55.411Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"patente\": \"QQQQ11\", \"marca\": \"Ford\", \"modelo\": \"Fiesta\", \"anio\": 2030, \"propietario\": 1}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "fc2229c2-e9fe-47fd-9c64-0c242e2804eb",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:34:08.556Z",
+            "modified": "2026-12-18T10:34:08.556Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"patente\": \"AB1\", \"marca\": \"Ford\", \"modelo\": \"Fiesta\", \"anio\": 2020, \"propietario\": 1}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "9fdd3e5b-62ca-4677-b281-cf679a355810",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:34:27.267Z",
+            "modified": "2026-12-18T10:34:27.267Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"folio\": \"OT-0100\", \"vehiculo\": 1, \"categoria\": 1, \"diagnostico\": \"Prueba\", \"costo_total\": \"0\", \"estado\": \"INGRESADA\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "1186511f-19f5-44f4-b106-4d75c2446fa5",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:34:39.957Z",
+            "modified": "2026-12-18T10:34:39.957Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"folio\": \"OT-0100\", \"vehiculo\": 1, \"categoria\": 3, \"diagnostico\": \"Prueba\", \"costo_total\": \"10000\", \"estado\": \"INGRESADA\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "61e535be-b4bc-44b0-9620-c20b5b550948",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/ordenes/",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:34:51.943Z",
+            "modified": "2026-12-18T10:34:51.943Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"folio\": \"OT-0101\", \"vehiculo\": 1, \"categoria\": 1, \"diagnostico\": \"corto\", \"costo_total\": \"10000\", \"estado\": \"FINALIZADA\"}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "9987d1df-a203-4d9e-958d-4862a344af1d",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/1/",
+            "method": "DELETE",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:35:15.460Z",
+            "modified": "2026-12-18T10:35:15.460Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "172c1ebd-38eb-496a-908c-1925d28e01c3",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/clientes/9999/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:35:33.353Z",
+            "modified": "2026-12-18T10:35:33.353Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "23e5e05e-99b3-4155-ba3d-2f466cc3fa7c",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/categorias/9999/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:35:39.653Z",
+            "modified": "2026-12-18T10:35:39.653Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        },
+        {
+            "_id": "fde51934-2e62-4c49-9d99-046b190c76e4",
+            "colId": "fb6773ae-bdeb-4a78-b32f-9a356f2bfda5",
+            "containerId": "",
+            "name": "Clientes - Listar 200 Copy",
+            "url": "http://127.0.0.1:8000/api/vehiculos/9999/",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-18T10:35:46.194Z",
+            "modified": "2026-12-18T10:35:46.194Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            }
+        }
+    ],
+    "ref": "XCvjUAlkN-VZR70cws3fxKnPFUqaw2MzXFKsmNRIs5tqhf1FWRBxhndKw-0j0Q1bF0RhKWCEjpxlTVTxhr1iTg"
+}
